@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Player Musical</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <nav>
+        <ul>
+          <li><a href="#">Início</a></li>
+          <li><a href="#">Buscar</a></li>
+          <li><a href="#">Biblioteca</a></li>
+        </ul>
+      </nav>
+
+      <div class="playlists">
+        <h3>Suas Playlists</h3>
+        <ul>
+          <li><a href="#">+ Nova Playlist</a></li>
+          <li><a href="#">Músicas curtidas</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main-content">
+      <header>
+        <h1>Descubra seu novo estilo musical</h1>
+        <div class="genres">
+          <div class="genre">Gospel</div>
+          <div class="genre">Pagode</div>
+          <div class="genre">Funk</div>
+          <div class="genre">Sertanejo</div>
+        </div>
+      </header>
+
+      <section class="top-hits">
+        <h2>Top Hits</h2>
+        <div class="hits">
+          <div class="hit-card">
+            <img src="fundo/rock.jpg" alt="Concrete Sky">
+            <h3>Concrete Sky</h3>
+            <p>Vocal: Leo "Chamas" Martins<br>Guitarra: Duda Krieger<br>Baixo: Tico Rezende<br>Bateria: Murilo Beck</p>
+            <audio controls>
+              <source src="musicas/Concrete sky.mp3" type="audio/mpeg">
+              Seu navegador não suporta áudio HTML5.
+            </audio>
+          </div>
+          <div class="hit-card">
+            <img src="fundo/pagode.jpg" alt="Volta Pra Sorrir">
+            <h3>Volta Pra Sorrir</h3>
+            <p>Produção musical: Rafael do Cavaco<br>Grupo: Só Sentimento</p>
+            <audio controls>
+              <source src="musicas/Volta Pra Sorrir.mp3" type="audio/mpeg">
+              Seu navegador não suporta áudio HTML5.
+            </audio>
+          </div>
+          <div class="hit-card">
+            <img src="fundo/trap.jpg" alt="Realeza Urbana">
+            <h3>Realeza Urbana</h3>
+            <p>Artista: R.A.F.A.<br>Beat por: DJ Nezz</p>
+            <audio controls>
+              <source src="musicas/Realeza Urbana.mp3" type="audio/mpeg">
+              Seu navegador não suporta áudio HTML5.
+            </audio>
+          </div>
+        </div>
+
+        <section class="featured-artists">
+          <h2>Artistas em Destaque</h2>
+          <div class="artist-list">
+            <div class="artist-card">
+              <img src="imagens/eminem.jpg" alt="Eminem">
+              <p>Eminem</p>
+            </div>
+            <div class="artist-card">
+              <img src="imagens/elvis_presley.jpg" alt="Elvis Presley">
+              <p>Elvis Presley</p>
+            </div>
+            <div class="artist-card">
+              <img src="imagens/MJ.png" alt="Michael Jackson">
+              <p>Michael Jackson</p>
+            </div>
+            <div class="artist-card">
+              <img src="imagens/tupacarte.jpg" alt="Tupac">
+              <p>Tupac</p>
+            </div>
+            <div class="artist-card">
+              <img src="imagens/thebeatles.jpg" alt="The Beatles">
+              <p>The Beatles</p>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <!-- Player -->
+  <footer class="player">
+    <div class="player-bar">
+      <span>0:00</span>
+      <input type="range" min="0" max="100" value="0">
+      <span>2:21</span>
+    </div>
+    <div class="player-controls">
+      <button>⏮️</button>
+      <button>⏯️</button>
+      <button>⏭️</button>
+    </div>
+  </footer>
+</body>
+</html>
